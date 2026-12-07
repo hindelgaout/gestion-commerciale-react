@@ -1,0 +1,14 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f7fb;
+}
+main {
+  max-width: 1050px;
+  margin: 40px auto;
+  padding: 28px;
+  background: white;
+}
+h1 {
+  color: #064a92;
+}
